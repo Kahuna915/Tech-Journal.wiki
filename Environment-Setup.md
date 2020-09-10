@@ -28,3 +28,15 @@
        > Press enter to bypass IPv6 config
        > No revert to HTTP
 
+### New Local User Admin Account:
+    > Type lusrmgr.msc (!!! Write out the exact there is no shortcuts, do not forget .msc!!)
+        > Right-click hit new user don't forget the credentials!!!!!!
+        > Hit users right-click on the name hit a member of and add to admins.
+#### Make sure IP For Workstation is set up:
+    > To do this right-click on ethernet hit network & internet settings
+    > Then click change adapter, right-click on ethernet, and hit properties, then find 
+    > Internet Protocol Version 4 (TCP/IPv4). Then update the settings
+
+
+ 
+    
