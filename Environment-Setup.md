@@ -36,7 +36,14 @@
     > To do this right-click on ethernet hit network & internet settings
     > Then click change adapter, right-click on ethernet, and hit properties, then find 
     > Internet Protocol Version 4 (TCP/IPv4). Then update the settings
-
+## GUI CONFIGURATION Pfsense:
+    > System Wizard: General Information
+        > Hostname: Fw1-yourname
+        > Domain: yourname.local
+        > Primary DNS: 8.8.8.8
+    > System Wizard: Configure WAN Interface
+        > RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
+    > System / User Manager : Set root Password (make sure to remember it)
 
  
     
