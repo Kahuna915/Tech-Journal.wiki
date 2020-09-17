@@ -1,4 +1,5 @@
 * [[Prerequisites]]
+* [[Troubleshoot In Case of Problems]]
 # ADDS
     > In server manager hit on manage -> Add Roles and Features
     > (Everything not listed here is default configurations)
