@@ -16,13 +16,15 @@
      > Also enter a DSRM password for recovery
 # DNS Error
     > Because we gave our environment a .local top level domain(TLD), an error is indicated during installation.  Valid top level domains are domains like .com, .gov, .edu, .net.  Because this is an internal domain, we will leave it as is.  The naming of local domains is the subject of many debates among systems administrators.
-     > Reboot the system and login with the Domain Administrator as opposed to your local user.
-     > Looks like:
+    > Reboot the system and login with the Domain Administrator as opposed to your local user.
+    > Looks like:
 <img width="377" alt="Signingintodomain" src="https://user-images.githubusercontent.com/62860262/93496803-acdf5600-f8dd-11ea-8f1e-755687648f6a.PNG">
+
 # Time For DNS!
     > Please note that your DNS server now points to 127.0.0.1 which is the loop back adapter for your computer and the DNS queries not handled locally are forwarded to your server which in turns forwards it to the DNS server 
+
 ## Adding DNS Record
-    > Run
+    > Run:
 <img width="319" alt="Runthesecommandds" src="https://user-images.githubusercontent.com/62860262/93497562-8cfc6200-f8de-11ea-9a76-2db706c20940.PNG">
 
     > As we can see we can't access fw01 by name and only by IP address, we need to create a DNS record on our server so that anyone using ad01 as a DNS server including itself can resolve the domain name to 10.0.5.2
@@ -59,10 +61,10 @@
     > Looks like:
 <img width="227" alt="users admin" src="https://user-images.githubusercontent.com/62860262/93504215-2f204800-f8e7-11ea-85be-dff5e7c120a8.PNG">
 
-        > Uncheck user has to change password for next login
+     > Uncheck user has to change password for next login
      > Right click on account hit add to a group
      > Type in domain admins and hit check names
-         > Now do this again but skip adding to group to create a basic user
+     > Now do this again but skip adding to group to create a basic user
 ### WS01 Joining your.local
     > Set the WS01's DNS to 10.0.5.5 or AD01's address!
         > Go to control panel -> System Security -> System and click change type in what you want for computer name and then select domain
