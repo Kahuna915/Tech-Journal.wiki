@@ -48,5 +48,30 @@
     > All settings are default except 
 <img width="228" alt="Not default" src="https://user-images.githubusercontent.com/62860262/93498639-09437500-f8e0-11ea-97b5-ded40e7accf2.PNG">
 
+    > Now this you have to make sure to do,
+    > on the the records of both fw01 and ad01 uncheck and check the update associated printer record
+    > On the reverse lookup it should look like this now and if not check the records:
+<img width="375" alt="Reverse lookup" src="https://user-images.githubusercontent.com/62860262/93503990-d781dc80-f8e6-11ea-88ca-f1f5ddccc23f.PNG">
+
+## Creating named domain users on ad01
+    > Go to AD DS -> Right click on the server name and hit Active Directory Users and Computers
+    > Now go to users -> right click and hit new user
+    > Looks like:
+<img width="227" alt="users admin" src="https://user-images.githubusercontent.com/62860262/93504215-2f204800-f8e7-11ea-85be-dff5e7c120a8.PNG">
+
+        > Uncheck user has to change password for next login
+     > Right click on account hit add to a group
+     > Type in domain admins and hit check names
+         > Now do this again but skip adding to group to create a basic user
+### WS01 Joining your.local
+    > Set the WS01's DNS to 10.0.5.5 or AD01's address!
+        > Go to control panel -> System Security -> System and click change type in what you want for computer name and then select domain
+    > Whatever your domain name is type that in and hit join
+    > If everything went smoothly it should say welcome to the Noah domain and restart PC.
+### Is It running smoothly
+   > Try this commands to make sure it works 
+<img width="285" alt="Commands to try" src="https://user-images.githubusercontent.com/62860262/93505157-7b1fbc80-f8e8-11ea-97d7-66172ade2024.PNG">
+
+
 
  
