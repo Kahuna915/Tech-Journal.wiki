@@ -4,9 +4,9 @@
 ## Changing IP settings
     > Use the nmtui command
     > Edit connection ens192
-    > use the arrows to navigate 
+    > Use the arrows to navigate 
     > Change IPv4 from automatic to manual
-    > add the IP in and the /24 for the subnet mask or whatever your subnet is
+    > Add the IP in and the /24 for the subnet mask or whatever your subnet is
     > Fill in the gateway and other areas
     > Make sure there's "x" in automatic connect
     > Hit hostname, create your hostname
@@ -15,7 +15,7 @@
     > After changing if you do ifconfig you probably won't have IP 
     > Type systemctl restart network
 # Adding Privaleged user
-    >  type useradd "nameoftheuser"
+    > Type useradd "nameoftheuser"
     > To give "nameofuser" a password tpype passwd "nameofuser"
 ## Giving admin privalges to "nameofuser"
     > Type "usermod -aG wheel "nameofuser"
