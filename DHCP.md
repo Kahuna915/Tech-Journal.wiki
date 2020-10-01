@@ -25,4 +25,6 @@
 # Windows 10 DHCP Client
     > Go to internet protocol version 4 (TCP/IPv4) Properties
     > Hit obtain an IP automatically
-
+## DHCP clients lease time
+    > Go into the file and write default-lease-time *seconds*;
+    > To set the max-lease-time *seconds*;
