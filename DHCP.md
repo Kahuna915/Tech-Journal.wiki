@@ -1,3 +1,4 @@
+* [[Securing SSH}} 
 # DHCP Lab 04
 ## Install DHCP Services
     > First things first SSH from AD01 --> DHCP01
