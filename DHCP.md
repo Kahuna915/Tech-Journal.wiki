@@ -28,3 +28,7 @@
 ## DHCP clients lease time
     > Go into the file and write default-lease-time *seconds*;
     > To set the max-lease-time *seconds*;
+### DHCP Packets
+    > Transaction ID is different so the host can see the different requests by the user
+    > DHCP Release is from the ipconfig /release which forgets the IP
+    > DHCP discover, offer, request and ack are all from ipconfig /renew which sets new ip
