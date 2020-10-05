@@ -10,7 +10,7 @@
 * [[Commands format]]
 * [[Environment Setup]]
 * [[DHCP]]
-* [[https://github.com/Kahuna915/Tech-Journal/wiki/Lab-ADDS---Group-Policy]]
+* [[Lab-ADDS---Group-Policy]]
 * [[Linux Configuration]]
 * [[Server 2019, ADDS and DNS]]
 
