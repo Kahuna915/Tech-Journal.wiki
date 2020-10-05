@@ -1,6 +1,6 @@
 # Assessment time!
     > Here is everything we have done into one place, my plan is to try to follow this best I can
-    > I have this which is all extremely in-depth processes, I have recorder every problem that I have encountered during these labs.
+    > I have this which is all extremely in-depth processes, I have recorded every problem that I have encountered during these labs.
     > My plan for this is after class Friday to start the assessment, I am hoping to finish in two hours I believe I can without problems.
     > I am going to focus on getting everything connected and being able to contact each other first after that I will worry about Active Directory, Group Policy. 
     > I believe where I may stumble on mistakes is the firewall and not putting the right command to make it permanent. I have accounted for this and will go extremely slow and review the commands for DHCP setup. 
