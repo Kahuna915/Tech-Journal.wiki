@@ -15,21 +15,12 @@
 * [[Server 2019, ADDS and DNS]]
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ![image](https://user-images.githubusercontent.com/62860262/92753602-08e33100-f358-11ea-92d5-72e775c80be5.png)
+
+
+### Presettings:
+![image](https://user-images.githubusercontent.com/62860262/95124829-050db900-0722-11eb-87fa-e7d67c98531c.png)
+
 # Assigning Interfaces (ON PfSense):
     > Make sure on Virtual Hardware settings, that Network adapter 1(WAN) and 2(LAN) are set up correctly 
     > Check to see if the MAC addresses of the network are assigned to the right interface
