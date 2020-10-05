@@ -1,3 +1,21 @@
+
+*[[Prequsitres]]
+*[[Linux Playbook]]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ![image](https://user-images.githubusercontent.com/62860262/92753602-08e33100-f358-11ea-92d5-72e775c80be5.png)
 # Assigning Interfaces (ON PfSense):
     > Make sure on Virtual Hardware settings, that Network adapter 1(WAN) and 2(LAN) are set up correctly 
