@@ -7,6 +7,7 @@
 * [[Linux File Permissions]]
 * [[Linux commands playbook]]
 * [[Securing SSH]]
+* [[Commands during the lab to use]]
 
 
 
