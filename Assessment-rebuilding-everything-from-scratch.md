@@ -44,7 +44,12 @@
     > System Wizard: Configure WAN Interface
         > RFC1918 Networks: Uncheck "Block private networks from entering via WAN"
     > System / User Manager : Set root Password (make sure to remember it)
+
+
+
+
 ---------------------------------------------------------------------------------------------------------------------------------------
+# Make Sure everything is working properly!
 # ADDS
     > In server manager hit on manage -> Add Roles and Features
     > (Everything not listed here is default configurations)
