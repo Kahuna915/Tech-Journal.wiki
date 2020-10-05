@@ -1,6 +1,7 @@
 
-*[[Prequsitres]]
+* [[Linux File Permissions]]
 * [[Linux commands playbook]]
+* [[Securing SSH]]
 
 
 
