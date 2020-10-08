@@ -17,7 +17,7 @@
 
 # Making a webpage
     > go to /var/www/html as root (cd)
-    > Create a file using vi example: jets.html:
+    > Create a file using vi example: index.html (webserver looks for index.html for homepage use index):
 
 ![image](https://user-images.githubusercontent.com/62860262/95137173-8753a880-0735-11eb-8e2f-97515dcc707f.png)
 ![image](https://user-images.githubusercontent.com/62860262/95137264-b2d69300-0735-11eb-95cc-561f71845cea.png)
