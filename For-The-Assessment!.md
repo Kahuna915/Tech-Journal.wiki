@@ -37,7 +37,7 @@
 ![image](https://user-images.githubusercontent.com/62860262/95138675-c8998780-0738-11eb-814b-294c6d5b2160.png)
  
 ### Enable SSH
-    > sudo dnf -y install openssh-server
+    > sudo yum –y install openssh-server openssh-clients
     > sudo systemctl start sshd
     > sudo systemctl status sshd
     > To make sure it runs everytime 
