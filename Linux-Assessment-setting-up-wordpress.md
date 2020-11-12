@@ -1,5 +1,6 @@
 * [[Securing SSH]]
 * [[Joining a linux domain]]
+    > Make sure to add DNS RECORD!
 # Adding Privaleged user
     > Type useradd "nameoftheuser"
     > To give "nameofuser" a password tpype passwd "nameofuser"
