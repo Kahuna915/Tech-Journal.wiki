@@ -1,5 +1,10 @@
 * [[Securing SSH]]
 * [[Joining a linux domain]]
+# Adding Privaleged user
+    > Type useradd "nameoftheuser"
+    > To give "nameofuser" a password tpype passwd "nameofuser"
+## Giving admin privalges to "nameofuser"
+    > Type "usermod -aG wheel "nameofuser"
 # How to Install PHP 5.6 on CentOS 7
     > yum install https://dl.fedoraproject.org/pub/epel/epel-release-latest-7.noarch.rpm
     > yum install http://rpms.remirepo.net/enterprise/remi-release-7.rpm
