@@ -55,6 +55,7 @@
     > exit
 ## Installing WordPress
     > yum install php-gd
+    > sudo service httpd restart
     > cd ~ 
     > yum install wget
     > wget http://wordpress.org/latest.tar.gz
