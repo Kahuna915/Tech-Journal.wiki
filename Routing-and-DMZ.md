@@ -13,3 +13,18 @@
 
 ![image](https://user-images.githubusercontent.com/62860262/105879449-30b5f700-5fd0-11eb-82da-82f2ed1c79cd.png)
 
+### Configuring basic routing on fw01
+     > Make sure the connections look similar to this:
+![image](https://user-images.githubusercontent.com/62860262/105883080-6bba2980-5fd4-11eb-92ad-fdc6d6649d28.png)
+
+     > Remember in Vyos configure, commit, save and exit!
+     > To set the hostname we do:
+![image](https://user-images.githubusercontent.com/62860262/105883195-94422380-5fd4-11eb-8f85-b196e4180e23.png)
+
+     > If there is DHCP setup... run delete interfaces ethernet eth0 address dhcp
+     > After deleting DHCP, time to set up the interfaces!
+     > We run configure --> set interfaces ethernet eth0 address 10.0.17.143/24 commit --> Save
+     > Then we want descirptions we run configure --> set interfaces ethernet eth0 description SEC350-WAN --> commit--> save--> exit 
+     > You continue this process for the rest!
+     > Setting gateway and DNS
+     > run configure--> set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 --> set system name (hit tab) --> set system name-server 10.0.17.2 --> commit --> save
