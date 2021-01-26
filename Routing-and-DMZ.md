@@ -28,3 +28,10 @@
      > You continue this process for the rest!
      > Setting gateway and DNS
      > run configure--> set protocols static route 0.0.0.0/0 next-hop 10.0.17.2 --> set system name (hit tab) --> set system name-server 10.0.17.2 --> commit --> save
+
+### Configuring Web01
+    > Make sure the network adapter is on SEC350-DMZ-noah.stiles
+    > add a user using adduser *noah* --> passwd *noah* --> usermod -aG wheel *noah*
+    > nmtui, adjust the settings appropriately
+
+
