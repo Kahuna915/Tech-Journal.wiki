@@ -45,3 +45,36 @@
 ![image](https://user-images.githubusercontent.com/62860262/105886848-eab16100-5fd8-11eb-9bc9-57bd89f65c33.png)
 
     > ON web01 you should be able to ping google.com and lookup google.com 
+### Configuring log01
+    > Make sure to edit the settings and connect the network adapter to DMZ
+    > Then after that, power it on and add a user, change the hostname and addresses using nmtui
+### Configuring httpd on web01
+    > Install httpd, then add in the ports 80, 443 TCP for the httpd server
+    > sudo firewall-cmd --permanent --zone=external-add-port=80/tcp | firewall-cmd --permanent --zone=external-add-port=443/tcp
+    > Then firewall-cmd --reload
+### Testing httpd on web01 from rw01 
+    > Go back to rw01 and go into edit connection and into IPV4 settings click on routes and then add the route
+![image](https://user-images.githubusercontent.com/62860262/105912448-7d61f800-5ff9-11eb-9dfb-fc1e0de913f7.png)
+
+    > Make sure to close the internet and reopen it / Restart the network!!!!!
+### Configuring rsyslog services on log01
+    > Add port 514 for both UDP and TCP
+    > sudo firewall-cmd --per,amemt --zone=external-add-port=514/udp 
+    >  sudo firewall-cmd --per,amemt --zone=external-add-port=514/tcp
+    > Go into /etc/rsyslog.conf and make these changes: 
+![image](https://user-images.githubusercontent.com/62860262/105912803-00834e00-5ffa-11eb-8b28-f2395445f57b.png)
+
+### Configuring rsyslog client on web01
+    > create the file shown below in /etc/rsyslog.d/sec350.conf
+![image](https://user-images.githubusercontent.com/62860262/105913132-67a10280-5ffa-11eb-8132-066dbdcc8657.png)
+
+    > test to see if it works:
+    > On Web01: 
+
+![image](https://user-images.githubusercontent.com/62860262/105913311-a040dc00-5ffa-11eb-826e-bf22d23849d2.png)
+
+    > On log01:
+![image](https://user-images.githubusercontent.com/62860262/105913353-b5b60600-5ffa-11eb-8dc0-cda8dc3d86aa.png)
+
+### SSH around
+    > After all this you should be able to ssh from rw01 --> web01 --> log01 using the IP addresses of all of them!
