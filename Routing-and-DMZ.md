@@ -34,4 +34,8 @@
     > add a user using adduser *noah* --> passwd *noah* --> usermod -aG wheel *noah*
     > nmtui, adjust the settings appropriately
 
+## Configuring fw01 for NAT and DNS forwarding in fw01
+    >  On Fw01 do:
+![image](https://user-images.githubusercontent.com/62860262/105886433-68c13800-5fd8-11eb-8fd4-772cd571bd0d.png)
 
+    > On web01 you should be able to ping 8.8.8.8 but not be able to nslookup it.
