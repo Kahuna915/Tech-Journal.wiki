@@ -39,3 +39,9 @@
 ![image](https://user-images.githubusercontent.com/62860262/105886433-68c13800-5fd8-11eb-8fd4-772cd571bd0d.png)
 
     > On web01 you should be able to ping 8.8.8.8 but not be able to nslookup it.
+### Configure fw01 for DNS forwarding 
+    > On fw01 configure it like so:
+
+![image](https://user-images.githubusercontent.com/62860262/105886848-eab16100-5fd8-11eb-9bc9-57bd89f65c33.png)
+
+    > ON web01 you should be able to ping google.com and lookup google.com 
