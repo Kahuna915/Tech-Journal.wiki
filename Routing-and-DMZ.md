@@ -10,3 +10,6 @@
 ### Wiring rw01
      > Hit on Network --> IPV4 settings 
      > Switch it to manual, and then enter in the address with the subnet mask, gateway, and DNS server, then hit save!
+
+![image](https://user-images.githubusercontent.com/62860262/105879449-30b5f700-5fd0-11eb-82da-82f2ed1c79cd.png)
+
