@@ -1,3 +1,4 @@
+* [[Terms not too familiar with]]
 # FW01
     > FW01 -network adapter #1 to WAN and #2 to LAN
 ### Setting IP address on FW01
