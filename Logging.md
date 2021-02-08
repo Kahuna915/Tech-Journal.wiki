@@ -18,6 +18,16 @@
         > Add the authpriv.* line to the sec350.conf on web01:
 ![image](https://user-images.githubusercontent.com/62860262/107232011-ef214500-69ee-11eb-9401-8c246da446b4.png)
 
-     > To test this ssh from rw01 to web01 and type the password in wrong at least once!
-     > On log01 run: ls -l /var/log/remote-syslog/web01-noahstiles/
-         > Then cat the sshd log: cat /var/log/remote-syslog/web01-noahstiles/*sshd*.log
+    > To test this ssh from rw01 to web01 and type the password in wrong at least once!
+    > On log01 run: ls -l /var/log/remote-syslog/web01-noahstiles/
+        > Then cat the sshd log: cat /var/log/remote-syslog/web01-noahstiles/*sshd*.log
+## Fw01 authpriv configuration
+    > On the vyos configuration we are going to send authentication messages from fw01 to log01
+        > In configure mode run: set system syslog host 172.16.50.5 facility authpriv level info
+        > commit it then save it
+    > Exit vyos until prompted to login again...login again, have one failed logon attempt. 
+    > On log01 install the tree package:
+        > yum install tree -y
+        > Then tree the remote-syslog directory tree /var/log/remote-syslog/
+        > To check the login log contents cat the *login.log located in
+            > cat /var/log/remote-syslog/fw01-noahstiles/*login.log
