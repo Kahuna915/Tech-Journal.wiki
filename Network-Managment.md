@@ -1,3 +1,4 @@
+* [[3 Terms I did not know]]
 ### Web01 setup
     > Firstly change the network adapter to LAN, then power on, and run nmtui
         > set the ip to 10.0.5.200/24
