@@ -49,4 +49,21 @@
         > App Context: Do app browser 
         > Click segement in path and put the number 4
         > In the create new index click yes and then put remote-syslog
+![image](https://user-images.githubusercontent.com/62860262/107234900-2513f880-69f2-11eb-8bce-245afa51d272.png)
+ 
+        > Should look like this.
+### Enable SSH login on fw01
+    > On the vyos system: Go into configure mode
+        > Use: set service ssh listen-address 10.0.17.143
+        > commit and save
+### Generate auth logs on vyOS and web01
+    > Open putty on the Champlain VDI 
+    > Connect to the jump box 192.168.4.32:2222
+    > Cyber local login, then ssh to vyos and then ssh into web01 using their IPs
+### To search on Splunk examples:
+    > index="remote-syslog" processes="sshd" "fw01-noahstiles" OR "web01-noahstiles"
+    > index="remote-syslog" 
+    > If the times are messed up, your machines are probably in different time zone
+        > I fixed this issue by changing the time zone on fw01, web01, and log01 to Eastern Standard time
+
 
