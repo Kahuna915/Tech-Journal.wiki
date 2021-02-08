@@ -31,3 +31,22 @@
         > Then tree the remote-syslog directory tree /var/log/remote-syslog/
         > To check the login log contents cat the *login.log located in
             > cat /var/log/remote-syslog/fw01-noahstiles/*login.log
+## Splunk on Log01
+    > On log01 wget splunk over...
+        > wget -c http://10.0.17.3/sec350/splunk-8.0.5.rpm
+    > Then rpm -ivh splunk-8.0.5.rpm
+        > To start splunk we cd /opt/splunk/bin 
+        > Then ./splunk start --accept-license
+        > ./splunk enable boot-start
+    > Add port 8000/tcp to the firewall:
+        > firewall-cmd --add-port=8000/tcp --permanent 
+        > firewall-cmd --reload
+    > Go to http://192.168.50.5 on rw01 should bring up the Splunk webserver.
+### Adding Data to Splunk 
+    > Go into settings --> Data Inputs --> Files and Directories --> New Local File and Directory
+        > In file directory write /var/log/remote-syslog
+        > Instead of automatic, do select and write linux_messages_syslog
+        > App Context: Do app browser 
+        > Click segement in path and put the number 4
+        > In the create new index click yes and then put remote-syslog
+
