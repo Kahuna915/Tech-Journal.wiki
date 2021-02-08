@@ -1,4 +1,4 @@
-[[*Setting the time zones on machines]]
+* [[Setting the time zones on machines]]
 ## log01: Log Organization
     > On Log01 re-commet the lines in /etc/rsyslog.conf like this:
 ![image](https://user-images.githubusercontent.com/62860262/107230349-f8111700-69ec-11eb-978d-9f6fbeb0f74a.png)
