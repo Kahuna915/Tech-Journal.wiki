@@ -13,3 +13,11 @@
         > logger -t SEC350 Testing from web01 to log01 with custom rsyslog config
     > On log01 you can run ls -lR --color /var/log/remote-syslog/
         > Then on log01 run cat /var/log/remote-syslog/web01-noahstiles/2021.02.10.SEC350.log
+### WEB01 authpriv logging
+    > Lets add logging on web01 by sending authentication messages to log01.
+        > Add the authpriv.* line to the sec350.conf on web01:
+![image](https://user-images.githubusercontent.com/62860262/107232011-ef214500-69ee-11eb-9401-8c246da446b4.png)
+
+     > To test this ssh from rw01 to web01 and type the password in wrong at least once!
+     > On log01 run: ls -l /var/log/remote-syslog/web01-noahstiles/
+         > Then cat the sshd log: cat /var/log/remote-syslog/web01-noahstiles/*sshd*.log
