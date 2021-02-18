@@ -86,6 +86,39 @@
             > Change Require host localhost to Require all granted
             > Then a little further down change allow form localhost to Allow from All
          > Save and exit!
+## Step 8
+    > cd /download/ (folder made in beginning)
+    > sudo yum install -y gcc mysql-devel autoconf automake libtool dos2unix help2man openssl-devel perl-devel rpm-devel
+    > wget https://www.cacti.net/downloads/spine/cacti-spine-1.2.3.tar.gz
+    > tar -xvf cacti-spine -1.2.3.tar.gz
+    > cd cacti-spince-1.2.3
+    > ./bootstrap
+    > ./configure
+    > make
+    > make install
+    > cd /usr/local/spine/etc/
+    > vi spine.conf 
+        > DB_Database: cactidb
+        > DB_User cactiuser
+        > DB_Pass cactipwd
+    > exit and save
+    > chorwn root:root /usr/local/spine/bin/spine
+    > chmod +s /usr/local/spine/bin/spine
+## Step 9    
+    > sudo systemctl restart httpd
+    > sudo systemctl restart mariadb
+    > sudo systemctl restart snmpd
+## Step 10
+    > Go to http://your ip address/cacti
+    > login as admin, admin
+    > current password admin, then make your password
+    > Everything is good to go.
+## Step 11: Add a device:
+    > Go into management, device, click add device
+    > Should look like: 
+![image](https://user-images.githubusercontent.com/62860262/108437339-21b31500-721b-11eb-8d5a-b66cd96432ec.png)
+
+    > Community String should be SYS265!!!!!!
 
     
     
