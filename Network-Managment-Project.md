@@ -58,5 +58,28 @@
 
 ![image](https://user-images.githubusercontent.com/62860262/108429280-c169a680-720d-11eb-8a75-55ecc28f57f6.png)
 
+## Step 6: Install PHP and packages:
+    > sudo yum install -y php-mysql php-pear php-common php-gd php-devel php php-mbstring php-cli php-intl php-snmp
+    > vi /etc/php.ini 
+        > :set nu
+        > :878 
+        > Insert get rid of commentor on date.timezone=
+            > date.timezone=America/New_York
+        > Save and exit file
+## Step 7: Install and configure Cacti
+    > sudo yum install cacti -y
+    > cd /usr/share/doc/cacti-(hit tab)
+    > ll
+    > mysql -uroot -p cactidb < cacti.sql
+    > cd /ysr/share/cacti/include/
+    > vi config.php
+        > $database_default ='cactidb';
+        > $database_username = 'cactiuser';
+        > $database_password = 'cactipwd';
+        > Save and exit file 
+    > cd /etc/cron.d/
+    > 
+    
+
     
     
