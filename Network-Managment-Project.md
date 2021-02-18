@@ -78,8 +78,14 @@
         > $database_password = 'cactipwd';
         > Save and exit file 
     > cd /etc/cron.d/
-    > 
-    
+    > vi cacti
+        > uncomment and change the 5 to a 1
+    > save and exit
+    > cd /etc/httpd/conf.d
+        > vi cacti.conf
+            > Change Require host localhost to Require all granted
+            > Then a little further down change allow form localhost to Allow from All
+         > Save and exit!
 
     
     
