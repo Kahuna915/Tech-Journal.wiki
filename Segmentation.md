@@ -49,12 +49,12 @@
     > commit save
     > set service DNS forwarding listen-address 172.16.200.2
     > set service DNS forwading allow-from 172.16.200.0/28
-### fw01 Static ROute 
+### fw01 Static Route 
     > set protocols static route 172.16.200.0/28 next-hop 172.16.150.3 commit and save
 ### Logging
     > delete everything in /var/log/remote-syslog directory
     > On web01 go into /etc/rsyslog.d/sec350.conf file and change to: 
-![image](https://user-images.githubusercontent.com/62860262/107987632-5b2a1d00-6f9c-11eb-8dcb-89091be8afbb.png)
+![image](https://user-images.githubusercontent.com/62860262/108775499-220b2300-752f-11eb-9c37-956a084a0e7f.png)
  
     > On fw01 run:
         > set system syslog host 172.16.200.10 facility authpriv level info --> commit and save
