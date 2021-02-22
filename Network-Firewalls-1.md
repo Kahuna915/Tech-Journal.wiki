@@ -42,4 +42,26 @@
              > set firewall name DMZ-to-WAN rule 1 action accept
              > set firewall name DMZ-to-WAN rule 1 state established enable
              > commit & save
+ ## DMZ and LAN Traffic
+    > Going to create default firewalls for LAN and DMZ and link them to zone policies
+    > We run:
+        > set firewall name DMZ-to-LAN default-action drop
+        > set firewall name DMZ-to-LAN enable-default-log
+        > set firewall name LAN-to-DMZ default-action drop
+        > set firewall name LAN-to-DMZ enable-default-log
+        > Commit and save:
+        > Then:
+            > set zone-policy zone LAN from DMZ firewall name DMZ-to-LAN
+            > set zone-policy zone DMZ from LAN firewall name LAN-to-DMZ
+            > Commit and save
+    > Right now our firewall drops everything!
+    > Run a logger -t testfw Web01-to-Log01 and then check:
+        > On Fw run:cat /var/log/messages | grep --color DPT=514
+   > To allow traffic through, we must run:
+       > set firewall name DMZ-to-LAN rule 10 action accept
+       > set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+       > set firewall name DMZ-to-LAN rule 10 destination port 514
+       > set firewall name DMZ-to-LAN rule 10 protocol udp
+       > commit & save
+   > Try the logger test again! And it should work! 
  
