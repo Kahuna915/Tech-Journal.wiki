@@ -57,11 +57,11 @@
     > Right now our firewall drops everything!
     > Run a logger -t testfw Web01-to-Log01 and then check:
         > On Fw run:cat /var/log/messages | grep --color DPT=514
-   > To allow traffic through, we must run:
-       > set firewall name DMZ-to-LAN rule 10 action accept
-       > set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
-       > set firewall name DMZ-to-LAN rule 10 destination port 514
-       > set firewall name DMZ-to-LAN rule 10 protocol udp
-       > commit & save
-   > Try the logger test again! And it should work! 
+    > To allow traffic through, we must run:
+        > set firewall name DMZ-to-LAN rule 10 action accept
+        > set firewall name DMZ-to-LAN rule 10 destination address 172.16.200.10
+        > set firewall name DMZ-to-LAN rule 10 destination port 514
+        > set firewall name DMZ-to-LAN rule 10 protocol udp
+        > commit & save
+    > Try the logger test again! And it should work! 
  
