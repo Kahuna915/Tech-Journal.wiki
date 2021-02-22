@@ -3,3 +3,4 @@
     > web01 can ping wks01 (you will likely need to create a windows firewall rule to allow in ICMP)
     > web01 can ping log01
     > log01 can ping wks01 and web01
+# Configuring FW01
