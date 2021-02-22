@@ -64,4 +64,48 @@
         > set firewall name DMZ-to-LAN rule 10 protocol udp
         > commit & save
     > Try the logger test again! And it should work! 
- 
+## LAN to DMZ
+    > We need to create a firewall rule to allow traffic between the LAN and DMZ 
+    > To create the Firewall rule on LAN-to-DMZ which allows port 80/tcp 
+        > set firewall name LAN-to-DMZ rule 10 action accept
+        > set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
+        > set firewall name LAN-to-DMZ rule 10 destination port 80
+        > set firewall name LAN-to-DMZ rule 10 protcol tcp
+        > commit and save
+        > set firewall name LAN-to-DMZ rule 1 action accept
+        > set firewall name LAN-to-DMZ rule 1 state established enable
+        > set firewall name DMZ-to-LAN rule 1 action accept
+        > set firewall name DMZ-to-LAN rule 1 state established enable
+        > commit and save
+## LAN-to-WAN
+    > set firewall name LAN-to-WAN default-action drop
+    > set firewall name LAN-to-WAN enable-default-log
+    > set zone-policy zone WAN from LAN firewall name LAN-to-WAN
+    > commit & save
+    > set firewall name LAN-to-WAN rule 1 action accept
+    > commit and save
+## WAN-to-LAN
+    > set firewall name WAN-to-LAN default-action drop
+    > set firewall name WAN-to-LAN enable-default-log
+    > set zone-policy zone LAN from WAN firewall name WAN-to-LAN
+    > Commit and Save
+    > set firewall name WAN-to-LAN rule 10 action acceot
+    > set firewall name WAN-to-LAN rule 10 destination address 172.16.200.10
+    > set firewall name WAN-to-LAN rule 10 destination port 514
+    > set firewall name WAN-to-LAN rule 10 protocol udp
+    > commit and save
+    > set firewall name WAN-to-LAN rule 1 action accept
+    > set firewall name WAN-to-LAN rule 1 state established enable
+    > commit and save
+# Configuring Firewall Mangement! 
+    > set zone-policy zone LAN interface eth0
+    > set zone-policy zone MGMT interface eth1
+    > commit and save
+        > set zone-policy zone LAN from MGMT firewall name LAN-to-MGMT
+        > commit and save
+    > set firewall name LAN-to-MGMT rule 20 action accept
+    > set firewall name LAN-to-MGMT rule 20 destination address 172.16.200.10
+    > set firewall name LAN-to-MGMT rule 20 protocol icmp
+    > Commit and Save
+    > set firewall name LAN-to-MGMT rule 10 action accept
+    > set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
