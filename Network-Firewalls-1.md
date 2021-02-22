@@ -109,3 +109,19 @@
     > Commit and Save
     > set firewall name LAN-to-MGMT rule 10 action accept
     > set firewall name LAN-to-MGMT rule 10 destination address 172.16.200.10
+    > set firewall name LAN-to-MGMT rule 10 destination port 514
+    > set firewall name LAN-to-MGMT rule 10 protocol udp
+    > Commit and Save
+    > set firewall name LAN-to-MGMT rule 1 action accept
+    > set firewall name LAN-to-MGMT rule 1 state established enable
+    > commit and save
+    > MGMT-LAN
+        > set firewall name MGMT-LAN default-action drop
+        > set firewall name MGMT-LAN enable-default-log
+        > set zone-policy zone LAN from MGMT firewall name MGMT-to-LAN
+        > commit and save
+    > set firewall name MGMT-to-LAN rule 1 action accept
+    > commit and save
+
+
+ 
