@@ -20,3 +20,15 @@
     > cd test-firewall/ 
     > echo "testing EC2 firewall" > index.html
     > python3 -m http.server 9000
+## How to Make a security group
+    > Go to instances --> then security --> Opened security group
+    > Edit inbound rules, add port 9000 and add source as 0.0.0.0/0 give it a description
+    > Then refresh the page
+## Lets install a windows server 2019
+    > Find the free tier eligible server 2019 AMI 
+    > In step 6 change security group to launch wizard 1
+    > Add the 3389 port to the security group
+    > Make sure you do the sys265 key again!
+    > Now RDP to your IP address of the box
+    > The login will be in instances (feel free to change the name for each box)
+    > under actions --> security --> get windows password using the key and then you can sign in.
