@@ -63,3 +63,9 @@
     > When all set run docker-compose up -d
     > Go to the browser and type in your docker01-noahstiles:8000
     > And complete the setup
+
+### Basic Docker commands
+    > docker ps
+        > basically you can see the services run and what port
+    > docker stop, start, rm, pause, they are all basic commands and basically do with how you say.
+    > docker-compose up -d, this starts up the program using the docker-compose.yml file and runs containers in the background
