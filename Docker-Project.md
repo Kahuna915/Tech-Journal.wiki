@@ -7,3 +7,4 @@
 
     > After it is ready, run docker-compose up -d
         > Enter in and set up Drupal
+        > Make sure to select postgresSQL instead of PHP and mariaDB
