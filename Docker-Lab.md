@@ -6,9 +6,12 @@
 
     > add a user sudo adduser noah
     > It prompts for all information give it a password
-    > sudo usermod -aG sudo noah ( you can also type the letters for sudo, and other groups.
+    > sudo usermod -aG sudo noah ( you can also type the letters for sudo, and other groups.)
+    > Just like: sudo usermod -aG 4,24,27,30,46,116 noah (each number represents a different control group)
     > vi /etc/hostname
     > update cloud.cfg
+    > Or set-hostname docker01-noahstiles
+    > Make sure to reboot the system
     > Go add a A and PTR dns record.
     > Disable remote root ssh   
  ## How to Install and Use Docker on Ubuntu 20.04
