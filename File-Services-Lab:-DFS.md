@@ -10,5 +10,6 @@
  * [[Network Managment]]
         
     > On computer management on DFS1 --> Go to shares --> and create a new shared drive with a folder path C:\dfs1 and only allow admins full access and others read-only access.
+    
     > Do the same for DFS2
     
