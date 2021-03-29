@@ -12,4 +12,11 @@
     > On computer management on DFS1 --> Go to shares --> and create a new shared drive with a folder path C:\dfs1 and only allow admins full access and others read-only access.
     
     > Do the same for DFS2
+### Testing to make sure it works
+    > In powershell run:
+        > dir \\dfs1-noahstiles\dfs1\
+        > echo "TestFile" > \\dfs1-noahstiles\dfs1\dfs1.txt
+        > dir \\dfs2-noahstiles\dfs2\
+        > echo "testfile2" > \\dfs2-noahstiles\dfs2\dfs2.txt
+        > cat these
     
