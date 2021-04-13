@@ -199,7 +199,7 @@ ________________________________________________________________________________
     > Enable it to start at boot:
     > systemctl enable dhcpd
 ## Configuring Firewall to allow incoming DHCP requests
-    > firewall-cmd --add=service=dhcp --permanent
+    > firewall-cmd --add-service=dhcp --permanent
     > firewall-cmd --reload
     > firewall-cmd --list-all
 # Windows 10 DHCP Client
