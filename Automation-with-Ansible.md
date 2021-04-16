@@ -8,7 +8,7 @@
 ## Ansible
     > On controller run:
     > Sudo apt install ansible sshpass python3-paramiko
-    > on each machine create a file in /etc/sudoers.d/sys265
+    > on each machine create a file in /etc/sudoers.d/sys265 (the file is sys265, not a directory)
     > In this file write:
 
 ![image](https://user-images.githubusercontent.com/62860262/111654109-d4f13880-87de-11eb-9d7b-5b6a4e3daf87.png)
