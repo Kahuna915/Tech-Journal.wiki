@@ -34,5 +34,6 @@
         > ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
     > Create am access-list which defines internal IPs that can use the Public IP pool test
         > access-list 1 permit 192.168.0.0 0.0.0.255
-    > Assign pool and access rule to interface with nat statement - basically saying that access-list 1 (192.168 addresses) can be translated to the PAT IP' from pool "test" when going from the "inside" to "outside". Overload states that the IP can be used by many (up to 64,000) clients:
+    > Assign pool and access rule to interface with nat statement - basically saying that access-list 1 (192.168 addresses)
+    > can be translated to the PAT IP' from pool "test" when going from the "inside" to "outside". Overload states that the IP can be used by many (up to 64,000) clients:
         > ip nat inside source list 1 pool test overload
